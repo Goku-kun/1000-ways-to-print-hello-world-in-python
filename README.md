@@ -82,3 +82,7 @@ replacing `<add-your-branch-name>` with the name of the branch you created earli
 
 If you go to your repository on GitHub, you'll see a `Compare & pull request` button. Click on that button.
 
+## Project Update
+
+This project demonstrates collaborative development using Git and GitHub.
+
